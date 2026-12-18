@@ -21,7 +21,7 @@
 
 | Part          | Details                                        |
 | ------------- | ---------------------------------------------- |
-| CPU           | AMD Ryzen 5 3500 (6 Cores / 6 Threads)         |
+| CPU           | AMD Ryzen 5 3500X (6 Cores / 6 Threads)         |
 | GPU           | NVIDIA GeForce RTX 3070 Ti (8GB)               |
 | Motherboard   | MSI X470 GAMING PLUS                           |
 | Memory        | 20GB (8GB x 2 + 4GB) DDR4-2400 — Kingston / Silicon Power |
@@ -36,12 +36,13 @@ Proxmox VE上で、ルーター（OPNsense）やHome Assistant、Ollamaなどを
 
 | Part          | Details                                        |
 | ------------- | ---------------------------------------------- |
-| CPU           | Intel Celeron G5925 (2 Cores / 2 Threads)      |
-| GPU           | AMD Radeon RX 6600 XT (8GB)                    |
-| Motherboard   | MSI H510M PRO-E                                |
+| CPU           | AMD Ryzrn 3500 (6 Cores / 6 Threads)      |
+| GPU           | NVIDIA GT 710                    |
+| Motherboard   | MSI A520-A PRO                                |
 | Memory        | 32GB (16GB x 2) DDR4-2666 — Samsung            |
 | Storage 1     | CFD CG4VX 240GB (SATA SSD)                     |
 | Storage 2     | 128GB SATA SSD                                 |
+| Storage 3     | Samsung 1TB HDD (SATA) |
 | PSU           | 玄人志向 STANDARD 500W                             |
 | OS            | Proxmox VE 9.2 (Debian 13 trixie)              |
 
