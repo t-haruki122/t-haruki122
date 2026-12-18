@@ -43,7 +43,7 @@ Proxmox VE上で、ルーター（OPNsense）やHome Assistant、Ollamaなどを
 | Storage 1     | CFD CG4VX 240GB (SATA SSD)                     |
 | Storage 2     | 128GB SATA SSD                                 |
 | Storage 3     | Samsung 1TB HDD (SATA) |
-| PSU           | 玄人志向 STANDARD 500W                             |
+| PSU           | KEIAN 300W SFX                             |
 | OS            | Proxmox VE 9.2 (Debian 13 trixie)              |
 
 ## Electronics
